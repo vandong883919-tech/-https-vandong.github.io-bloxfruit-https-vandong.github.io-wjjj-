@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>WPNV – Tải Cho Điện Thoại</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;}
+:root{--chinh:#e6212a;--tim:#9333ea;--xanhla:#16a34a;--vang:#facc15;--do:#ef4444;--sang:#f9fafb;--vien:#374151;}
+body{background:linear-gradient(180deg,#050505 0%,#1a1010 100%);color:var(--sang);min-height:100vh;padding-bottom:30px;}
+
+/* === THÔNG BÁO KHÔNG HỖ TRỢ PC === */
+.bao-loi-pc{display:none;text-align:center;padding:80px 20px;}
+.bao-loi-pc .icon{font-size:90px;margin-bottom:20px;}
+.bao-loi-pc h2{font-size:26px;color:var(--do);margin-bottom:10px;}
+.bao-loi-pc p{font-size:16px;color:#94a3b8;line-height:1.7;}
+
+/* === GIAO DIỆN CHỈ DÀNH CHO ĐIỆN THOẠI === */
+.giao-dien-dt{display:none;}
+
+.khung{max-width:520px;margin:0 auto;padding:20px;}
+.dau{text-align:center;margin-bottom:25px;padding-bottom:15px;border-bottom:1px solid var(--vien);}
+.dau h1{font-size:32px;color:var(--chinh);margin-bottom:5px;}
+.dau p{font-size:14px;color:#9ca3af;}
+.thong-bao-dt{margin-top:10px;padding:10px;background:rgba(250,204,21,0.1);border-radius:10px;border:1px solid var(--vang);font-size:13px;color:#fde047;}
+
+.muc-phan-mem{background:rgba(255,255,255,0.05);border:1px solid var(--vien);border-radius:14px;padding:15px;margin-bottom:15px;}
+.muc-phan-mem.noi-bat{border-color:var(--tim);background:rgba(147,51,234,0.08);}
+.dau-muc{display:flex;align-items:flex-start;gap:12px;margin-bottom:10px;}
+.bieu-tuong{width:50px;height:50px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:24px;flex-shrink:0;}
+.thong-tin .ten{font-size:17px;font-weight:bold;margin-bottom:3px;}
+.thong-tin .mo-ta-nho{font-size:13px;color:#9ca3af;line-height:1.4;}
+.the-loai{display:inline-block;margin-top:4px;padding:2px 8px;border-radius:4px;font-size:11px;}
+.the-loai.mien-phi{background:rgba(22,163,74,0.15);color:#86efac;}
+.the-loai.chinhthuc{background:rgba(147,51,234,0.15);color:#c084fc;}
+
+.chi-tiet{font-size:13px;color:#aaa;margin:10px 0;display:flex;gap:15px;flex-wrap:wrap;}
+.chi-tiet span{display:flex;align-items:center;gap:4px;}
+
+.nhom-nut-tai{display:flex;flex-direction:column;gap:8px;margin-top:10px;}
+.nut-tai{padding:12px;border:none;border-radius:10px;color:#fff;font-size:14px;font-weight:bold;cursor:pointer;transition:0.2s;display:flex;align-items:center;justify-content:center;gap:6px;width:100%;text-decoration:none;}
+.nut-tai.android{background:linear-gradient(135deg,var(--xanhla),#15803d);}
+.nut-tai.ios{background:linear-gradient(135deg,var(--tim),#7e22ce);}
+.nut-tai:hover{transform:translateY(-2px);}
+
+.canh-bao{margin-top:8px;font-size:11px;color:#fcd34d;line-height:1.4;}
+.chan{margin-top:40px;text-align:center;font-size:12px;color:#4b5563;padding-top:15px;border-top:1px solid var(--vien);}
+</style>
+</head>
+<body>
+
+<div class="bao-loi-pc" id="baoLoiPC">
+  <div class="icon">📱🚫💻</div>
+  <h2>KHÔNG HỖ TRỢ TRÊN MÁY TÍNH</h2>
+  <p>Website này được thiết kế CHỈ dành cho điện thoại di động.<br>Vui lòng mở lại bằng điện thoại Android hoặc iPhone để sử dụng đầy đủ chức năng nhé!</p>
+</div>
+
+<div class="giao-dien-dt" id="giaoDienDT">
+<div class="khung">
+  <div class="dau">
+    <h1>📦 WPNV – KHO TẢI ĐIỆN THOẠI</h1>
+    <p>Tải ứng dụng MIỄN PHÍ • An toàn • Chính thức</p>
+    <div class="thong-bao-dt">⚠️ Trang này CHỈ hoạt động trên điện thoại, không dùng được trên máy tính</div>
+  </div>
+
+  <!-- ROBLOX QUỐC TẾ -->
+  <div class="muc-phan-mem noi-bat">
+    <div class="dau-muc">
+      <div class="bieu-tuong" style="background:var(--tim);">🎮</div>
+      <div class="thong-tin">
+        <div class="ten">ROBLOX QUỐC TẾ</div>
+        <div class="mo-ta-nho">Chơi hàng triệu game toàn cầu • Phiên bản đầy đủ cho di động</div>
+        <span class="the-loai mien-phi">MIỄN PHÍ</span>
+        <span class="the-loai chinhthuc">CHÍNH THỨC</span>
+      </div>
+    </div>
+    <div class="chi-tiet">
+      <span>📱 Android / iOS</span>
+      <span>📂 ~100 MB</span>
+      <span>🔒 Nguồn chính thức</span>
+    </div>
+    <div class="nhom-nut-tai">
+      <a href="https://play.google.com/store/apps/details?id=com.roblox.client" target="_blank" class="nut-tai android">🤖 TẢI CHO ANDROID</a>
+      <a href="https://apps.apple.com/us/app/roblox/id431946152" target="_blank" class="nut-tai ios">🍎 TẢI CHO IPHONE</a>
+    </div>
+    <div class="canh-bao">Mở trực tiếp trên CH Play/App Store, không qua trung gian</div>
+  </div>
+
+  <!-- DELTA X -->
+  <div class="muc-phan-mem">
+    <div class="dau-muc">
+      <div class="bieu-tuong" style="background:var(--chinh);">🔺</div>
+      <div class="thong-tin">
+        <div class="ten">DELTA X</div>
+        <div class="mo-ta-nho">Công cụ tối ưu • Tăng tốc & sửa lỗi kết nối</div>
+        <span class="the-loai mien-phi">MIỄN PHÍ</span>
+      </div>
+    </div>
+    <div class="chi-tiet"><span>📱 Chỉ Android</span><span>📂 3.7 MB</span></div>
+    <button class="nut-tai android" onclick="alert('🔽 Đang chuẩn bị tải...')">⬇️ TẢI NGAY</button>
+  </div>
+
+  <div class="chan">
+    <p>© 2026 WPNV • Dành riêng cho người dùng di động</p>
+  </div>
+</div>
+</div>
+
+<script>
+// === TỰ ĐỘNG KIỂM TRA: CHỈ HIỆN KHI LÀ ĐIỆN THOẠI ===
+function kiemTraThietBi(){
+  const thongTin = navigator.userAgent.toLowerCase();
+  const laDienThoai = /android|webos|iphone|ipad|ipod|blackberry|iemobile|opera mini|mobile/.test(thongTin);
+
+  if(laDienThoai){
+    document.getElementById('giaoDienDT').style.display = 'block';
+    document.getElementById('baoLoiPC').style.display = 'none';
+  }else{
+    document.getElementById('baoLoiPC').style.display = 'block';
+    document.getElementById('giaoDienDT').style.display = 'none';
+  }
+}
+kiemTraThietBi();
+</script>
+</body>
+</html>
